@@ -90,8 +90,8 @@ class RangeService
     private function buildRange(
         string $startColumn,
         int $startRow,
-        string $endColumn = null,
-        int $endRow = null
+        ?string $endColumn = null,
+        ?int $endRow = null
     ): string {
         return sprintf('%s%d:%s%d', $startColumn, $startRow, $endColumn ?? $startColumn, $endRow ?? $startRow);
     }

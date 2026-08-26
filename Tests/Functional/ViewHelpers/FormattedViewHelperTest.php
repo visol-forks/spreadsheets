@@ -18,7 +18,7 @@ class FormattedViewHelperTest extends AbstractViewHelperTestCase
      *
      * @param array<mixed> $cellMock
      */
-    public function testRender(string $expected, array $cellMock, string $target = null): void
+    public function testRender(string $expected, array $cellMock, ?string $target = null): void
     {
         $cellValue = $this->createConfiguredMock(CellDataValueObject::class, $cellMock);
         self::assertEquals(

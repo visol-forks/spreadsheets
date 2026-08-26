@@ -88,7 +88,7 @@ class DataHandlerHookTest extends UnitTestCase
         array $references,
         bool $updateTriggered = false,
         array $updateParams = [],
-        callable $closure = null
+        ?callable $closure = null
     ): void {
         // update file repository mock with given reference uid's
         $references = array_map(function ($reference) {
